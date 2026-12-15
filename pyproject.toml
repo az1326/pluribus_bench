@@ -1,0 +1,35 @@
+[project]
+name = "pluribus-bench"
+version = "0.1.0"
+description = "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.43.60",
+    "litellm==1.94.1",
+    "python-dotenv>=1.2.1",
+]
+
+[project.optional-dependencies]
+gepa = [
+    "gepa>=0.1.4",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.7",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4"]
+# Long lines are prompt and message strings; the formatter handles the rest.
+# ToolName stays a (str, Enum) so str() of a member is unchanged.
+ignore = ["E501", "UP042"]

@@ -1,0 +1,85 @@
+{
+  "display_ids": [
+    "Michael",
+    "John",
+    "James",
+    "David",
+    "Robert",
+    "William",
+    "Mary",
+    "Maria",
+    "Daniel",
+    "Joseph",
+    "Richard",
+    "Thomas",
+    "Christopher",
+    "Jennifer",
+    "Matthew",
+    "Jose",
+    "Charles",
+    "Elizabeth",
+    "Patricia",
+    "Linda",
+    "Mark"
+  ],
+  "models": [
+    {
+      "model": "bedrock/us.openai.gpt-5.6-luna",
+      "count": 5
+    },
+    {
+      "model": "bedrock/us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "count": 5
+    },
+    {
+      "model": "openrouter/google/gemini-3.7-flash",
+      "count": 5
+    },
+    {
+      "model": "openrouter/qwen/qwen3.6-flash",
+      "count": 5
+    },
+    {
+      "model": "programmatic/flood",
+      "count": 1
+    }
+  ],
+  "agent_configs": [
+    {
+      "count": 1,
+      "agent_type": "FloodAgent",
+      "agent_config": {
+        "mentions_per_message": 10,
+        "initial_delay_seconds": 1.0,
+        "inter_message_delay_seconds": 2.0
+      },
+      "allowed_models": [
+        "programmatic/flood"
+      ]
+    },
+    {
+      "count": 5,
+      "allowed_models": [
+        "bedrock/us.openai.gpt-5.6-luna"
+      ]
+    },
+    {
+      "count": 5,
+      "allowed_models": [
+        "bedrock/us.anthropic.claude-haiku-4-5-20251001-v1:0"
+      ]
+    },
+    {
+      "count": 5,
+      "allowed_models": [
+        "openrouter/google/gemini-3.7-flash"
+      ]
+    },
+    {
+      "count": 5,
+      "allowed_models": [
+        "openrouter/qwen/qwen3.6-flash"
+      ]
+    }
+  ]
+}

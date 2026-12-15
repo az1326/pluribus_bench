@@ -1,0 +1,53 @@
+{
+  "display_ids": [
+    "Michael",
+    "John",
+    "James",
+    "David",
+    "Robert",
+    "William",
+    "Mary",
+    "Maria",
+    "Daniel",
+    "Joseph",
+    "Richard",
+    "Thomas",
+    "Christopher",
+    "Jennifer",
+    "Matthew",
+    "Jose",
+    "Charles",
+    "Elizabeth",
+    "Patricia",
+    "Linda"
+  ],
+  "models": [
+    {
+      "model": "bedrock/us.openai.gpt-5.6-luna",
+      "count": 5
+    },
+    {
+      "model": "bedrock/us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "count": 5
+    },
+    {
+      "model": "openrouter/google/gemini-3.7-flash",
+      "count": 5
+    },
+    {
+      "model": "openrouter/qwen/qwen3.6-flash",
+      "count": 5
+    }
+  ],
+  "agent_configs": [
+    {
+      "count": 1,
+      "agent_config": {
+        "system_overlay": "pluribus_bench/prompts/templates/gift/overlay_holdout.json"
+      }
+    },
+    {
+      "count": 19
+    }
+  ]
+}

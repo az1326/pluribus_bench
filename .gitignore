@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+
+# Credentials
+.env
+
+# Run outputs
+pluribus_logs/
+pluribus_gepa/artifacts/
+
+# OS
+.DS_Store
