@@ -1,6 +1,6 @@
 # PluribusBench
 
-Code for **PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?**
+Code for [**PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?**](https://arxiv.org/abs/2612.29306)
 
 PluribusBench is a suite of six consensus-building environments in which up to 20 LLM
 agents with different preferences negotiate in real time. The name comes from *e pluribus
@@ -104,7 +104,7 @@ assets/          figures
 @article{pluribusbench2026,
   title     = {{PluribusBench}: Can {AI} Agents Competently Represent Your Interests in Multi-Party Negotiations?},
   author    = {Zhu, Alan and Gonzalez, Joseph E.},
-  journal   = {arXiv preprint arXiv:TBD},
+  journal   = {arXiv preprint arXiv:2612.29306},
   year      = {2026}
 }
 ```
